@@ -1,5 +1,5 @@
 summary: Library for reading RAW files from digital photo cameras
 webpage: https://www.libraw.org/
-version: 0.21.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/libraw-0.21.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: c41fe0bdd690a3f9a977e1a1058a1559ef216f96b0ae1a5e6495185a5b8780ad
+version: 0.22.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libraw-0.22.3-android-31-arm64-v8a.release.tar.xz
+bin-sha: a541890e7fa879cf67e830839cdcdd4a2d8465d0fb14fc0ead44e93682cac2f9

@@ -1,5 +1,5 @@
 summary: Frontend for libraries libburn and libisofs
 webpage: https://www.libburnia-project.org
 version: 1.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/libisoburn-1.5.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: 861d7500d74a8d8a780ade1de00d1fc7e2d0053f33112e2e25c251236e446c3b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libisoburn-1.5.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 694ded66d6e38142c3a0736b2d7998c21e9282dd1de7d455e6f31cd41095006b

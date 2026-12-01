@@ -1,5 +1,5 @@
 summary: Apply a diff file to an original
-webpage: https://savannah.gnu.org/projects/patch
-version: 2.7.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/patch-2.7.6-android-31-arm64-v8a.release.tar.xz
-bin-sha: 51a0c9aa003b2828661e8a6a675bab4fadc15a4966a19282fc7453e294e0dbbd
+webpage: https://www.gnu.org/software/patch
+version: 2.8.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/patch-2.8.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 7e16c635559f527ce24a0c8b70f83c18f6f5a49c06dce9faff78cd03f86fe855

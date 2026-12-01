@@ -1,5 +1,5 @@
 summary: F-Droid client
-webpage: https://github.com/mvdan/fdroidcl
-version: 0.7.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/fdroidcl-0.7.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: d2118c097c16f4517759e4eaccbfbe0e1d9aa1e5a9ef0f79dd6b45c20b09da57
+webpage: https://github.com/Hoverth/fdroidcl
+version: 0.8.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/fdroidcl-0.8.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: b603cd7ff1cb2883ae71bf59e60c10526ba296348705149adba770e449cdfd16

@@ -1,5 +1,5 @@
-summary: Modern replacement for ls(1)
+summary: A modern alternative to ls(1)
 webpage: https://github.com/eza-community/eza
-version: 0.20.17
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/eza-0.20.17-android-31-arm64-v8a.release.tar.xz
-bin-sha: 8affa023f68e6aadad85984dcc3744bc8e7dd41babf4f35b4e3bbf073c2381a2
+version: 0.23.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/eza-0.23.5-android-31-arm64-v8a.release.tar.xz
+bin-sha: 48145b3cfe72b4bcf36b2ae89bdb5eb74e66b8fc799de84b56946d8427795bc4

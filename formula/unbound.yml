@@ -1,5 +1,5 @@
 summary: Validating, recursive, caching DNS resolver
 webpage: https://www.unbound.net
-version: 1.21.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/unbound-1.21.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 1770b97c5757b834837a320bb1b8c2545ba1b0c5660999bacd1761e83c364297
+version: 1.26.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/unbound-1.26.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 94a3f61cc6330e8a86b1d9d94b2df37d5735ef0b497e743227fc1322c1baa80a

@@ -1,0 +1,5 @@
+summary: Project for generating C bindings from Rust code
+webpage: https://github.com/mozilla/cbindgen
+version: 0.29.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/cbindgen-0.29.4-android-31-arm64-v8a.release.tar.xz
+bin-sha: a5b414e4960575362c2d11c9ebb319b0be4c7c66f0ae43245c796977c20f0a99

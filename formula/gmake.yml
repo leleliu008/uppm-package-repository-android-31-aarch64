@@ -1,5 +1,5 @@
 summary: Utility for directing compilation
 webpage: https://www.gnu.org/software/make
 version: 4.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/gmake-4.4.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 10ed2674d9d29c787031d26b88e1382dbbcd71a0303b8791c030185a154f5ca0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/gmake-4.4.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 2c4cd0a494524a1709f710d4ba8c6e5003349d46a77fd8a4d9f5bf20d12c045d

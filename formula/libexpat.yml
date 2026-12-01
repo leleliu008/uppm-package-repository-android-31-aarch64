@@ -1,5 +1,5 @@
 summary: XML 1.0 parser
 webpage: https://libexpat.github.io
-version: 2.6.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/libexpat-2.6.4-android-31-arm64-v8a.release.tar.xz
-bin-sha: 05a2b1ba8f6faca391ad6290c2131d8e7a96569886f9ebe7cb7fc8a6ad378f9a
+version: 2.10.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libexpat-2.10.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 8dd79b664d18f6ea7e850fe261daccd54c8d6c5561223579c1f23c84ed37302b

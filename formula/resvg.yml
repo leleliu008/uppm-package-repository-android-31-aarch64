@@ -1,5 +1,5 @@
 summary: A command-line tool to convert SVG to PNG
-webpage: https://github.com/RazrFalcon/resvg
-version: 0.42.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/resvg-0.42.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 059b6db912d633dd1089659976f38c320f69fd373f1b80540297f04fa274a5a9
+webpage: https://github.com/linebender/resvg
+version: 0.50.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/resvg-0.50.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 42795c5e8b79437a526d7ced92f4f3194a490442bad7f85917a5bde982f1cc03

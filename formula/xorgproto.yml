@@ -1,0 +1,5 @@
+summary: X.Org Protocol Headers
+webpage: https://xorg.freedesktop.org/
+version: 2026.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/xorgproto-2026.1-android-aarch64.release.tar.xz
+bin-sha: a5ab5e47bc44f5810397c40510acc2b0deb2cd46389de234f4e573f7d99e8767

@@ -1,5 +1,5 @@
 summary: Compact general purpose allocator
 webpage: https://github.com/microsoft/mimalloc
-version: 2.1.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/libmimalloc-2.1.7-android-31-arm64-v8a.release.tar.xz
-bin-sha: a1822bbace6eabdbf2979500ab04a2d006e0f5ceefa877ae17de933900247a64
+version: 3.6.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libmimalloc-3.6.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 373669fe92c6885fb7fee3420a103dc66face24074f8083589fab4b1df0f11fd

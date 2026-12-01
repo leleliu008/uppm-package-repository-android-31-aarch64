@@ -1,5 +1,5 @@
 summary: A free, general-purpose data compression with a high compression ratio
 webpage: https://tukaani.org/xz
-version: 5.6.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/liblzma-5.6.3-android-31-arm64-v8a.release.tar.xz
-bin-sha: 794f7bc45f0048707dffa4c97a7532ef6568c03b671013f46ccf1897a70cd3b5
+version: 5.8.4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/liblzma-5.8.4-android-31-arm64-v8a.release.tar.xz
+bin-sha: 1f0dcfcb6719db47c25935601a792f8e8677e9ca702ce01a94f9d4443b6e1511

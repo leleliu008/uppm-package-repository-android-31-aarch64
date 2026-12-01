@@ -1,5 +1,5 @@
 summary: A lightweight implementation of the Ruby language
 webpage: https://mruby.org/
 version: 3.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/mruby-3.0.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 5551f54195c13c763de21918bfbcf1e9efb9b9cc841beaa5afa77c11616db1bf
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/mruby-3.0.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 883fbef8a9ff2f58de4b80d06458bbc9bd77b935d345d18ec1828790497e6de6

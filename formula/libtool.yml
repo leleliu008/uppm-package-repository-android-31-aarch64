@@ -1,5 +1,5 @@
 summary: Generic library support script
 webpage: https://www.gnu.org/software/libtool
-version: 2.4.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.22/libtool-2.4.7-android-31-arm64-v8a.release.tar.xz
-bin-sha: 6a4c81e673d09a76a172cbca69a261d95c9d2603223fa4cfbef3f21bfb103138
+version: 2.6.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libtool-2.6.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 98d86e7c31397e56db331e1388e257ae476080b563f698b35ab580ec8f1d91bc

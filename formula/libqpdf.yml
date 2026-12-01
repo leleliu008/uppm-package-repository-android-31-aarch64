@@ -1,5 +1,5 @@
-summary: A C++ library that performs content-preserving transformations on PDF files
+summary: C++ library that performs content-preserving transformations on PDF files
 webpage: https://github.com/qpdf/qpdf
-version: 11.9.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/libqpdf-11.9.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 221ecc75d43d5cf3ed7e1722f10f0cb5cae4d7d77827795d49186a28603e5914
+version: 12.4.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libqpdf-12.4.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 0884e383f3b546310b3e85b9dbb54e032a39270921595fb645a6a5a8c66b4b77

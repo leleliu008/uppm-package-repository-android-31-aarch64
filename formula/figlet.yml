@@ -1,5 +1,5 @@
 summary: Banner-like program prints strings as ASCII art
 webpage: http://www.figlet.org/
 version: 2.2.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/figlet-2.2.5-android-31-arm64-v8a.release.tar.xz
-bin-sha: 5185cb1ae4ece068ba198613546ff5bddfe11a6fc0aa56bb9d31967fe8e282aa
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/figlet-2.2.5-android-31-arm64-v8a.release.tar.xz
+bin-sha: 34c25af746dd1fd83478046aa8a1e490e3e958a7ad96d7c672d7b7453f9fbb14

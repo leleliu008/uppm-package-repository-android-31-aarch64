@@ -1,5 +1,5 @@
 summary: A third-party, open-source ProtonMail CardDAV, IMAP and SMTP bridge
 webpage: https://github.com/emersion/hydroxide
-version: 0.2.21
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/hydroxide-0.2.21-android-31-arm64-v8a.release.tar.xz
-bin-sha: 6555df466f1a2314dd5a21de4b2eb8d59a3a276303918b04f992b5ae6e6af371
+version: 0.2.32
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/hydroxide-0.2.32-android-31-arm64-v8a.release.tar.xz
+bin-sha: 9f526dbc67ed4735976065453d24988bc0b4b662465669ef268bfb7097b2ec1c

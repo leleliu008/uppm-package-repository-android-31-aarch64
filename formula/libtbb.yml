@@ -1,5 +1,5 @@
-summary: Rich and complete approach to parallelism in C++
-webpage: https://github.com/oneapi-src/oneTBB
-version: 2021.12.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/libtbb-2021.12.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: cde66d1f45c1a0ef942b77fba4f10c1efce91e145e01dddd44af15232b251f3a
+summary: A portable C++ library for parallel programming developed by Intel
+webpage: https://github.com/uxlfoundation/oneTBB
+version: 2023.2.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libtbb-2023.2.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 239f85aa770bcf35691dc2527038db40c84c92b2536a7801369476e98ac5cec7

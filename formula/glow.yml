@@ -1,5 +1,5 @@
 summary: A terminal based markdown reader
 webpage: https://github.com/charmbracelet/glow
-version: 2.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/glow-2.0.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 9a9ee87a9b68b45f15d667b0ea88f2613bb8bc5f5c6640aca8a261b5f3db1546
+version: 3.0.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/glow-3.0.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: fe9a14644d2156d7ac41f0e56ee8209b7b1100b0c799770c9bba6a9bd0935574

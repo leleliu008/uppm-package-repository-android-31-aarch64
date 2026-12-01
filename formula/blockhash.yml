@@ -1,5 +1,5 @@
 summary: A perceptual image hash calculation tool based on algorithm descibed in Block Mean Value Based Image Perceptual Hashing by Bian Yang, Fan Gu and Xiamu Niu
 webpage: https://github.com/commonsmachinery/blockhash
 version: 0.3.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/blockhash-0.3.3-android-31-arm64-v8a.release.tar.xz
-bin-sha: d6d53e4ac672b8a97e082f067576b411577681a9a2ea404092a8c1ffa01423f7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/blockhash-0.3.3-android-31-arm64-v8a.release.tar.xz
+bin-sha: 7bbeaff7913af1a0d2e67e9c2e7542b41ae9d088f7d7501bfbc58dc8fd010406

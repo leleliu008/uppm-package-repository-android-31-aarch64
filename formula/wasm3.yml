@@ -1,5 +1,5 @@
 summary: High performance WebAssembly interpreter
 webpage: https://github.com/wasm3/wasm3
-version: 0.5.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/wasm3-0.5.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 379c53f5050994a3637a303e402739fe451b93770a275c088f1439d52a2b1e7b
+version: 0.9.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/wasm3-0.9.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: b54cdf57569857c08b80a884bb89ee502502e60a2bfe6091a9383e1518248a6e

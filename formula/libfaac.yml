@@ -1,0 +1,5 @@
+summary: ISO AAC audio encoder
+webpage: https://sourceforge.net/projects/faac
+version: 2.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libfaac-2.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 6daae607b46b17082cd21ba7cc8d3414e5326a39b6109e91e64b8a06c8b39769

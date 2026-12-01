@@ -1,5 +1,5 @@
-summary: Real-time data compression library
+summary: A portable lossless data compression library written in ANSI C
 webpage: https://www.oberhumer.com/opensource/lzo
 version: 2.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/liblzo-2.10-android-31-arm64-v8a.release.tar.xz
-bin-sha: 4b09e6e223ebbc449b05759b23cb56b084bf2758863ce0837c0198ccdb06f949
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/liblzo-2.10-android-31-arm64-v8a.release.tar.xz
+bin-sha: feef794d8578a61aa29cbb8f93822a85894dbcc3deb3e843194d5fd9884cbb85

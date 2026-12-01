@@ -1,5 +1,5 @@
 summary: X.509 and CMS library
 webpage: https://www.gnupg.org/related_software/libksba
-version: 1.6.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/libksba-1.6.7-android-31-arm64-v8a.release.tar.xz
-bin-sha: 51e18267bfc6bc119954732c7ad3f9e0169f7b2e007969edf29f74886af80b84
+version: 1.8.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libksba-1.8.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: d073709ca7d4fb7a7deb9df52a5dc559260dfab64b8777c2b03be1132e57e2c7

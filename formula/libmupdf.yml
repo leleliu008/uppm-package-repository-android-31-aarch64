@@ -1,5 +1,5 @@
-summary: The ultimate library for managing PDF documents
+summary: Lightweight PDF and XPS viewer
 webpage: https://mupdf.com/
-version: 1.24.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/libmupdf-1.24.9-android-31-arm64-v8a.release.tar.xz
-bin-sha: 37f480c0acf44884c247bfafa397d12779a4f57a99a75af77e8747dda8ffe153
+version: 1.28.6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libmupdf-1.28.6-android-aarch64.release.tar.xz
+bin-sha: fd859ae47816f3575e3509ddb7516863206dff55ef7c4140804125c74aada4a6

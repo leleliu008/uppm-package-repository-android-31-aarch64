@@ -1,5 +1,5 @@
-summary: QR Code generation
+summary: QR Code generation library
 webpage: https://fukuchi.org/works/qrencode
 version: 4.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/libqrencode-4.1.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 04c7b5b7e67b15bc7439dfe1728e4238127cec2a8f386776bbb202591b79a24f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libqrencode-4.1.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 72fff4bd6ac0672aff3523e93840c540df8d2312e3473dcf290d14ecc0308891

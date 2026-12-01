@@ -1,5 +1,5 @@
 summary: A simple (but less powerful) GNU gettext libintl replacement
 webpage: https://github.com/j-jorge/libintl-lite
-version: 2025.01.28
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/libintl-lite-2025.01.28-android-31-arm64-v8a.release.tar.xz
-bin-sha: 17a5591ca4ec39495c4af8134a492974a0f5af7c512cfd4d2ddd828c2a529e5e
+version: 1.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libintl-lite-1.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 9732a73d3d341bf24db48083dca658b3a4576e0395bf3fd9fd7e09f15cfbb699

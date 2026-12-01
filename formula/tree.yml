@@ -1,5 +1,5 @@
 summary: Display directories as trees (with optional color/HTML output)
-webpage: http://mama.indstate.edu/users/ice/tree
-version: 2.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2025.01.28/tree-2.1.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 6ad62406d954e948f0a57a9412f82fd0508223d407f1b0dffbee3534f850d230
+webpage: https://oldmanprogrammer.net/source.php?dir=projects/tree
+version: 2.3.2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/tree-2.3.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 4879b0a8e4927e9170c1eac12c6620382fa3f37ec19734333ceaa6a5743d5399
