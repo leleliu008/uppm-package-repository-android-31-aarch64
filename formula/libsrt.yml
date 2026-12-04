@@ -1,5 +1,5 @@
 summary: Secure Reliable Transport
 webpage: https://www.srtalliance.org/
 version: 1.5.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libsrt-1.5.7-android-31-arm64-v8a.release.tar.xz
-bin-sha: 2fa15feff7024662aab57e7811dc2d944341366ee4ee9270504bbac738ca338e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libsrt-1.5.7-android-31-arm64-v8a.release.tar.xz
+bin-sha: 060870b63140bb099d5f2f932bffcf7567ea3e4d1ab05e1eb2ff5d57c80c963e

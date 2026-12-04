@@ -1,5 +1,5 @@
 summary: New way of working with Protocol Buffers
 webpage: https://github.com/bufbuild/buf
 version: 1.75.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/buf-1.75.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: d6f51edd818783d702e59305a052e69fb58003c19560230def23604cf3306872
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/buf-1.75.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 71002fd3ced74d0ca2699482681e37b3a958eb83e90ddd287a038ef23006859b

@@ -1,5 +1,5 @@
 summary: Library for support vector machines
 webpage: https://www.csie.ntu.edu.tw/~cjlin/libsvm/
 version: 3.37
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libsvm-3.37-android-31-arm64-v8a.release.tar.xz
-bin-sha: 0ebd1c2f185eb36dfb5a96d7edd9aeb142debbd0ce6f55c91969aeecdfc76852
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libsvm-3.37-android-31-arm64-v8a.release.tar.xz
+bin-sha: 4f8b1a0a1c35057dad4a42eebc775ccad7c781295339190f6ebdc45921c57553

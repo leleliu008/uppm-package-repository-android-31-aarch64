@@ -1,5 +1,5 @@
 summary: Library for a binary-based efficient data interchange format
 webpage: https://msgpack.org/
 version: 7.0.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/msgpack-c-7.0.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: 003a1831e543ac2b78d1ac411f04fb4014b4d85efa3a54519012023e17950ba7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/msgpack-c-7.0.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: c829834f234475afa466c75fcda923c7b2e185382b1b5adbde5af30487cd6def

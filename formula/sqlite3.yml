@@ -1,5 +1,5 @@
 summary: A command-line tool for interacting with SQLite databases
 webpage: https://sqlite.org/
 version: 3.54.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/sqlite3-3.54.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 7c2bff44926ee1aa3f1d8816733393f8d1b805909b11c3749a90f7bcb00ea923
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/sqlite3-3.54.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 27ed3aaa2939e7e046d799a2196d07ebd4b42eb367f83bf755a176885c3faec8

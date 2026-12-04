@@ -1,5 +1,5 @@
 summary: GNU internationalization (i18n) and localization (l10n) library
 webpage: https://www.gnu.org/software/gettext
 version: 1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/gettext-1.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 1cb070560f72d5089602911f7c5c0dfc97d744c71d01a3d35d551018aa96838c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/gettext-1.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: f7a09dd5a153e06a7bf4c9f65b97bba183b8ac488a4e2391fc27c57bdc9856a5

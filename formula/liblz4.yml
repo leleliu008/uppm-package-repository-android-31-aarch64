@@ -1,5 +1,5 @@
 summary: Extremely Fast Compression algorithm
 webpage: http://www.lz4.org/
 version: 1.11.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/liblz4-1.11.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 0fc065be3a92bfec3ee73f3cee490147b83c34bfe3bb206e255e4e6d97616946
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/liblz4-1.11.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: e3694b77af87d37f322de07054b23a3326ca10c58629562dc1faef046780d524

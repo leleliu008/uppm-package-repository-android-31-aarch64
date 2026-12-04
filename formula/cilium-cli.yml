@@ -1,5 +1,5 @@
 summary: CLI to install, manage & troubleshoot Kubernetes clusters running Cilium
 webpage: https://github.com/
 version: 0.20.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/cilium-cli-0.20.3-android-31-arm64-v8a.release.tar.xz
-bin-sha: 5bcf8015d0a14cc179d2a9045312a3c04bc307823d8acc1e627e9cce6129008d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/cilium-cli-0.20.3-android-31-arm64-v8a.release.tar.xz
+bin-sha: ef07999defd7b82e0a966cda597ffa62b6881ad9f15ee2f30dd501042074bede

@@ -1,5 +1,5 @@
 summary: hexdump library and cli
 webpage: https://www.25thandclement.com/~william/projects/hexdump.c.html
 version: 20181215
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libhexdump-20181215-android-31-arm64-v8a.release.tar.xz
-bin-sha: f4c59a9008a3a7ec3a74e8706b6d84135b5ca867c06e6cd17e1ae3c029a1d167
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libhexdump-20181215-android-31-arm64-v8a.release.tar.xz
+bin-sha: 0be772b4691b046faa02c370a9d4f5677a865d003d58b9a53543b547829b8260

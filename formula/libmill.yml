@@ -1,5 +1,5 @@
 summary: Go-style concurrency in C
 webpage: https://github.com/sustrik/libmill
-version: 2026.11.16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libmill-2026.11.16-android-31-arm64-v8a.release.tar.xz
-bin-sha: de047b035497e7946d46288e6ceaeafbda8a3e575c6f74bacc9973543bf132b5
+version: 2026.12.03
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libmill-2026.12.03-android-31-arm64-v8a.release.tar.xz
+bin-sha: 497b2408fea0285bd575e1e7256b85d05f41392da50f53f7d86c5daf79c5cd75

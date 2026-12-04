@@ -1,5 +1,5 @@
 summary: International domain name library
 webpage: https://www.gnu.org/software/libidn
 version: 1.44
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libidn-1.44-android-31-arm64-v8a.release.tar.xz
-bin-sha: 31792e7af0c19b556cffe078502eab75bc07f7b750ad71256526c04eef6693a4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libidn-1.44-android-31-arm64-v8a.release.tar.xz
+bin-sha: 4d78a7a0315457fe20a8d7d6ca0cd62fe74ee06deafd7d27dcfe294d101b074b

@@ -1,5 +1,5 @@
 summary: A fast, simple fuzzy text selector with an advanced scoring algorithm
 webpage: https://github.com/jhawthorn/fzy
 version: 1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/fzy-1.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: e6154e65e5b941fc0017186ffe86414a6026ac31595994e01ee552c073251c34
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/fzy-1.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: e80d1c66d966e50d5c2435b1ec195dfae391b9bd65bfec20d49d20a9bf6df4b7

@@ -1,5 +1,5 @@
 summary: Command-line XML and HTML beautifier and content extractor
 webpage: https://github.com/sibprogrammer/xq
 version: 1.5.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/xq-1.5.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: a12fc373fbc11446e788fc48d246f0b8ac09ff2805549876947620275ca02f3e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/xq-1.5.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 3ffc335135509c87b89f2a3de21f5d9e31c82fb67cb4fcc480854107355e7353

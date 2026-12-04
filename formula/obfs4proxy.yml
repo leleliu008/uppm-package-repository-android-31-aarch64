@@ -1,5 +1,5 @@
 summary: Pluggable transport proxy for Tor, implementing obfs4
 webpage: https://github.com/Yawning/obfs4
 version: 0.0.14
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/obfs4proxy-0.0.14-android-31-arm64-v8a.release.tar.xz
-bin-sha: 2584c0c1cd4200e2b6ed1fe38724e33d223cfbfba0fe41956cbc4f1afd49545e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/obfs4proxy-0.0.14-android-31-arm64-v8a.release.tar.xz
+bin-sha: 615638a3f67d13c609e459d004609392001eb34dd20e94e8c742e1a34ff026e5

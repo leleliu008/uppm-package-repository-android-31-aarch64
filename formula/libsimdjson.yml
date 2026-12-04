@@ -1,5 +1,5 @@
 summary: SIMD-accelerated C++ JSON parser
 webpage: https://simdjson.org
-version: 5.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libsimdjson-5.1.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 3de5ed28957d4a12caa5ec2e0339b7ad32e05ff505065251989def1311e6a8c9
+version: 5.3.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libsimdjson-5.3.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: d7314d1196a0f21d368b077da274c8fdac21e740565de169b8c4b09f63d123db

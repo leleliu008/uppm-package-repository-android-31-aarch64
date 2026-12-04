@@ -1,5 +1,5 @@
 summary: The C reference implementation of CommonMark
 webpage: https://commonmark.org/
 version: 0.31.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/cmark-0.31.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: 36ea3c77376164ac145c2d115c7628189c59345715d62b66187f067b42886506
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/cmark-0.31.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 17aa1bbb84a99473d42510074fcfb39db80ce2ddf74345f7ccfd069dacaf61db

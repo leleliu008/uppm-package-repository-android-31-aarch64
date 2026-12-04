@@ -1,5 +1,5 @@
 summary: A simple, small, efficient, C++ XML parser library
 webpage: https://leethomason.github.io/tinyxml2/
 version: 11.0.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libtinyxml2-11.0.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: fa095be50d15ebaf8073de3f71a7e286cc79c7fc52e322bfc0a8ec33bc79ed4e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libtinyxml2-11.0.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: ce7644e232e4a57b430e7634050da764b25b6223074be0f4f76b363b49115ec7

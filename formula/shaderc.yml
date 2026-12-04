@@ -1,5 +1,5 @@
 summary: A collection of tools, libraries, and tests for Vulkan shader compilation
 webpage: https://github.com/google/shaderc
 version: 2026.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/shaderc-2026.4-android-31-arm64-v8a.release.tar.xz
-bin-sha: ec92e989a640c6bddc8aca2fd349b7580c673a1ac386e63c69badea349dba4b4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/shaderc-2026.4-android-31-arm64-v8a.release.tar.xz
+bin-sha: ad84a49e3e91aa2315348ed20c28ecc7889dd89fe611b0af84beba1cfb8e0a68

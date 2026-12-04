@@ -1,5 +1,5 @@
 summary: Just-In-Time Compiler (JIT) for the Lua programming language
 webpage: https://luajit.org/
-version: 2.1.1794386141
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/luajit-2.1.1794386141-android-31-arm64-v8a.release.tar.xz
-bin-sha: 08d28b4bcecd0c0bc18253b0154e9e298a15bf9f8c01e032dd62ae8c316706f4
+version: 2.1.1795877850
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/luajit-2.1.1795877850-android-31-arm64-v8a.release.tar.xz
+bin-sha: bf89b3f6337ed70554a30e34a70ac32c92ecc02157dce825c77c3d6f6d213f17

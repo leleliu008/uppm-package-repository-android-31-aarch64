@@ -1,5 +1,5 @@
 summary: get NIS domain name
 webpage: https://man7.org/linux/man-pages/man2/getdomainname.2.html
 version: 1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libgetdomainname-1-android-31-arm64-v8a.release.tar.xz
-bin-sha: bb1c41c88fee1e910c3e1f1d3d24f769339349dca0f7cb20bbd65675469c5bcb
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libgetdomainname-1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 549ad586d062276e2cbb3cfa2d0aff2b426ce1c995b33393dc54b31599874af0

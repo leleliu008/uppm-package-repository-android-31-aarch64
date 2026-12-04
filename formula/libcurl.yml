@@ -1,5 +1,5 @@
 summary: A free and easy-to-use client-side URL transfer library
 webpage: https://curl.se/
 version: 8.23.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libcurl-8.23.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 16ff2e6a32b1c6ed24736d9a483421d583ad5e88f68f46ac69f5dc1a76630b61
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libcurl-8.23.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 6e2809a6f44fb131ab29bccee88418538a853f0e97c127ad4091725dde9d8bda

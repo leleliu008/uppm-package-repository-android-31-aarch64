@@ -1,5 +1,5 @@
 summary: C++ geography library
 webpage: https://geographiclib.sourceforge.io/
 version: r2.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/geographiclib-r2.7-android-31-arm64-v8a.release.tar.xz
-bin-sha: 0ca8f91f7ee8ff7cddde1333ee5c6ca7e962fa677c1700e2f902e6377f1dad61
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/geographiclib-r2.7-android-31-arm64-v8a.release.tar.xz
+bin-sha: d49ed9b2daa9fa33f835be0ef8aa8cec9cf0567418d0104354212090339e3227

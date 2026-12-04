@@ -1,5 +1,5 @@
 summary: C library to convert SVG to PNG
 webpage: https://github.com/RazrFalcon/resvg
 version: 0.50.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libresvg-0.50.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 4bfa4ce20cb58a4c57e70c3f63c668fbc2b4ee931e42fb660bd4d8a395742585
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libresvg-0.50.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 1d5ac8c143427c9d7c379df92c2b630298d98961f8241743b91f60223d183a53

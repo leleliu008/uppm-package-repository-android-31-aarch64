@@ -1,5 +1,5 @@
 summary: A powerful tool for managing and manipulating wireless devices
 webpage: https://wireless.wiki.kernel.org/en/users/Documentation/iw
 version: 6.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/iw-6.7-android-31-arm64-v8a.release.tar.xz
-bin-sha: a4c14030c386c6f85511f933f9ec29566fc68b14f1032e4d9024350bb22b027a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/iw-6.7-android-31-arm64-v8a.release.tar.xz
+bin-sha: c702b07a698fadfa837d7d3a32bfa3df89f9605bdb7b79127cc2e6d66e5df4cf

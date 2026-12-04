@@ -1,5 +1,5 @@
 summary: A small library aims at hiding the various difficulties of dlopening libraries from programmers
 webpage: https://www.gnu.org/software/libtool
 version: 2.6.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libltdl-2.6.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: 478a5143922f31e5d8a1678b4a978a03c7486699b1d668fecbb7412b6c59ab54
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libltdl-2.6.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 7eb27aed4042a6bedcbe0f182b7ebbb731ac65b55b143f8c60c1ed5d7ebec71d

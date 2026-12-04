@@ -1,5 +1,5 @@
 summary: Library to create an ISO-9660 filesystem with extensions like RockRidge or Joliet
 webpage: https://files.libburnia-project.org/
 version: 1.5.8.pl02
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libisofs-1.5.8.pl02-android-31-arm64-v8a.release.tar.xz
-bin-sha: d6c0f93934bbf3966ffb9647c8ddfbe82bc299b1b812513d87d58f25a116088f
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libisofs-1.5.8.pl02-android-31-arm64-v8a.release.tar.xz
+bin-sha: 54aee95b8e38d1fb1a6ddc8c7e56da8aeca04b7e93af15082471bd0065cad0e9

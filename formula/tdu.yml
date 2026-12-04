@@ -1,5 +1,5 @@
 summary: Top Disk Usage
 webpage: https://github.com/josephpaul0/tdu
 version: 1.36
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/tdu-1.36-android-31-arm64-v8a.release.tar.xz
-bin-sha: 968c6a1dfaac3e87a27ee077ffd2bd376e48b2db9043ca7573efd572b53d4134
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/tdu-1.36-android-31-arm64-v8a.release.tar.xz
+bin-sha: 6b2557e4900cffdb8cc6aa0af9d5d012bd77f98edfef080a791d29fe7c2a8383

@@ -1,5 +1,5 @@
 summary: Image manipulation library
 webpage: https://www.ijg.org/
 version: 10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libjpeg-10-android-31-arm64-v8a.release.tar.xz
-bin-sha: 4b22c029e185dbbf65ca424fb85946f4fd9ff8e2e286727806750648211aa3d8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libjpeg-10-android-31-arm64-v8a.release.tar.xz
+bin-sha: d68064376c0e71bd659ed95cfa13ca48e06c17286530ee4be8048264744501e3

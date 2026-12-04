@@ -1,5 +1,5 @@
 summary: C access to FITS data files with optional Fortran wrappers
 webpage: https://heasarc.gsfc.nasa.gov/docs/software/fitsio/fitsio.html
 version: 4.7.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libcfitsio-4.7.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 593f9e4a2f50a9733b62f72968af8228df84d034e8c16185fabaf598e291af11
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libcfitsio-4.7.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: d9cd1f17a80137373da8950c6ac0775a6f42617361e386f6af147c2c050d3d63

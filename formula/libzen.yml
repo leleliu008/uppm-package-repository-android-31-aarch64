@@ -1,5 +1,5 @@
 summary: Unified display of technical and tag data for audio/video
 webpage: https://mediaarea.net/
 version: 0.4.41
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libzen-0.4.41-android-31-arm64-v8a.release.tar.xz
-bin-sha: 379e104186a98142366505044fe0513096c03a8f63657bf07f3530bb517094c7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libzen-0.4.41-android-31-arm64-v8a.release.tar.xz
+bin-sha: 856144c0301c5d5600532303ae191bbd5673ce317f05e54e6d0e7422cc02532d

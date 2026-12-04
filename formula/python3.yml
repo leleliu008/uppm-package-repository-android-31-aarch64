@@ -1,5 +1,5 @@
 summary: Interpreted, interactive, object-oriented programming language
 webpage: https://www.python.org/
 version: 3.11.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/python3-3.11.11-android-31-arm64-v8a.release.tar.xz
-bin-sha: f24313f71dd1a6e25f5799d7aa478c94bba6d6effca3e82bfefb650f5e8785fd
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/python3-3.11.11-android-31-arm64-v8a.release.tar.xz
+bin-sha: ee3fbb8f80bdb11e2fcd65bd9f9dd2693f94068fbfc171278762f5661c80a655

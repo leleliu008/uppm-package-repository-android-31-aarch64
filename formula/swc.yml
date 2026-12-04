@@ -1,5 +1,5 @@
 summary: A super-fast Rust-based JavaScript/TypeScript compiler
 webpage: https://swc.rs
 version: 1.16.22
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/swc-1.16.22-android-31-arm64-v8a.release.tar.xz
-bin-sha: d16679d0a58a49dde5edbae13e94b39cf2579585bd846690004604a45e10880c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/swc-1.16.22-android-31-arm64-v8a.release.tar.xz
+bin-sha: 4865197702a61a7440b0f53e7fb509721f2680593c97535b733efc210474c829

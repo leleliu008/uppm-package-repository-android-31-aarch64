@@ -1,5 +1,5 @@
 summary: WebSocket client and server, and HTTP client command-line tool
 webpage: https://github.com/machinezone/IXWebSocket
 version: 11.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libixwebsocket-11.3.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: be9e9ca753d708888d6370172c848d9e1ebf62f84244d73f302a07d55e6ea855
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libixwebsocket-11.3.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 3907db159f2b715d9d88beefc414b2fcbd9dc9b6a93ed8f489f8f2afe76cf090

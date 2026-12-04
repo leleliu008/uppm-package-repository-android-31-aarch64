@@ -1,5 +1,5 @@
 summary: Terminal based graphical activity monitor inspired by gtop and vtop
 webpage: https://github.com/xxxserxxx/gotop
 version: 4.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/gotop-4.2.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 856f9c23232813b0ba473d61f1356a32a869486d6052d29ed11818bcc2f23b65
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/gotop-4.2.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 0a01e2effe428bc1dd1939d7752f15d05c5220816108baec9097954e37a4b474

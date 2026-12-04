@@ -1,5 +1,5 @@
 summary: A socket daemon to multiplex connections from and to iOS devices
 webpage: https://libimobiledevice.org/
 version: 1.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/usbmuxd-1.1.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 49495b64eae13d5c385617f295c995304fa4ab74f7a73ea070356a0d4a518e36
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/usbmuxd-1.1.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: c485aed037de73d4e1d77bd5e2f9bf519c2a11f12de79a2c832e43dae3a880f5

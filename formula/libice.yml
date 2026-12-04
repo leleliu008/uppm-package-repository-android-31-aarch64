@@ -1,5 +1,5 @@
 summary: X.Org Inter-Client Exchange Library
 webpage: https://xorg.freedesktop.org/
 version: 1.1.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libice-1.1.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: 7fdf08af7fcd5d911b8e73ee50f7cd845bc5e3a91a6f0db7d91e1d11f053d73b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libice-1.1.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: eca8c55c14c269992b2a4907ba40a50ab17a60af10cd92007ea07817c1e194c1

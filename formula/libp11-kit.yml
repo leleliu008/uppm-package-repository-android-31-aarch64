@@ -1,5 +1,5 @@
 summary: Library to load and enumerate PKCS#11 modules
 webpage: https://p11-glue.freedesktop.org
 version: 0.26.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/libp11-kit-0.26.6-android-31-arm64-v8a.release.tar.xz
-bin-sha: ddad29c3ec174ebd5ee20a6bb59bff381348fbf4a8d9b89589919bd5d78a5ea5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libp11-kit-0.26.6-android-31-arm64-v8a.release.tar.xz
+bin-sha: bd364246c6139756911203be1e8bc7142464b644901d9c9c34fbdea08c57ab7a

@@ -1,5 +1,5 @@
 summary: Interactive cli tool for HTTP inspection
 webpage: https://github.com/asciimoo/wuzz
 version: 0.5.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.01.1/wuzz-0.5.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: d09e0eb84e7ace48459706b108a99a32da8b6a2d9402bd06d2da6fda060ba3ca
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/wuzz-0.5.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: a24c086f67df6908e1eba4ef649e5af20ef57e7290f610ca6e79bbd616f52d84
