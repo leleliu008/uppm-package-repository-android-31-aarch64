@@ -1,5 +1,5 @@
 summary: A free command-line compiler for Twine/Twee story formats
 webpage: https://github.com/tmedwards/tweego
 version: 2.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/tweego-2.1.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 2d46e404b2f0aa8c4612b3a91e57090f95336696a9585a6faedd4a9b77e68f8e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/tweego-2.1.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: c35b5039601239368e0c7a23c27c28e9cdb189f98be9404c42d16557c8a81202

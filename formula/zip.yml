@@ -1,5 +1,5 @@
 summary: Compression and file packaging/archive utility
 webpage: https://infozip.sourceforge.io/Zip.html
 version: 3.0.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.2/zip-3.0.13-android-31-arm64-v8a.release.tar.xz
-bin-sha: a489aed1a1abb875b82bbd4d9a8c2678827591a51bb1cd6ad836cd6a54a907ab
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.2/zip-3.0.13-android-31-arm64-v8a.release.tar.xz
+bin-sha: d7b8f056439f0545bba6511caf67e6a6617985bf6d0b2de563d977486beb7ce3

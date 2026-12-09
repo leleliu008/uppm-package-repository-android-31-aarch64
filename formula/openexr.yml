@@ -1,5 +1,5 @@
 summary: High dynamic-range image file format
 webpage: https://www.openexr.com/
 version: 3.5.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/openexr-3.5.5-android-31-arm64-v8a.release.tar.xz
-bin-sha: 30602b50d19c5925825a909367bf41d7a5f465df01c21fa503ac8e6df50e6a40
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/openexr-3.5.5-android-31-arm64-v8a.release.tar.xz
+bin-sha: a359b6840ac69e572b2ea8e62b1bb84d6b3de79950ab0c5528423bf4af6daea1

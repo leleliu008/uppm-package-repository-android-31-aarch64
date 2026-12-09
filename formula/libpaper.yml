@@ -1,5 +1,5 @@
 summary: Library for handling paper characteristics
 webpage: https://github.com/rrthomas/libpaper
 version: 2.2.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libpaper-2.2.8-android-31-arm64-v8a.release.tar.xz
-bin-sha: 54220a2b93c994faac003b6235481813143206b9a97d0b1f1c20f9b97dcd714c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libpaper-2.2.8-android-31-arm64-v8a.release.tar.xz
+bin-sha: 71e395cecc8d7721619f78f3ff8673fe5d010c2aef87aa3def523d0ee8a999d1

@@ -1,5 +1,5 @@
 summary: A command-line interface to the libfribidi library and can be used to convert a logical string to visual output
 webpage: https://github.com/fribidi/fribidi
 version: 1.0.18
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/fribidi-1.0.18-android-31-arm64-v8a.release.tar.xz
-bin-sha: 851cf01f1b10f036f896126016b00972714111be97e3c7a3ded4ba0ffe2d4e0b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/fribidi-1.0.18-android-31-arm64-v8a.release.tar.xz
+bin-sha: 3a5e537b14ad3e8837824c8f8c63393fceace4e46f241a477db2e4435f7d65d0

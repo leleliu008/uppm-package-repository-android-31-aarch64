@@ -1,5 +1,5 @@
 summary: Image processing and image analysis library
 webpage: http://www.leptonica.org/
 version: 1.87.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libleptonica-1.87.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 476fd77a5d9ad6a66aace2425132927b9bd0b1b421785293293318f7d129935a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libleptonica-1.87.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 117d89c2c777cd3e6624eed506ace81f8d5503ae1ea39b6a9aa346dcdb7fc22d

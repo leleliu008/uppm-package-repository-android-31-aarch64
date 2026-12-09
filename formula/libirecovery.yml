@@ -1,5 +1,5 @@
 summary: Library and utility to talk to iBoot/iBSS via USB
 webpage: https://www.libimobiledevice.org
 version: 1.4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libirecovery-1.4.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 0d308e0d2d61b5f8ecae1ea596ea05a6495064f582a5d73da27c771d558b4150
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libirecovery-1.4.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 5d894d6024a5ff35f371d625379bd0f048bffa2ded39b5e3bd997368ec9c1662

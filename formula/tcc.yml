@@ -1,5 +1,5 @@
 summary: Tiny C compiler
 webpage: http://www.tinycc.org/
 version: 0.9.27
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/tcc-0.9.27-android-31-arm64-v8a.release.tar.xz
-bin-sha: 1c612889ddf13a76e73def48b01abf63e326a3e4a95b421af613211d7b5712ad
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/tcc-0.9.27-android-31-arm64-v8a.release.tar.xz
+bin-sha: e01d7258b43acf5053b62f6e912a36bb187ca088628d4b4eededbe5d0b4351bb

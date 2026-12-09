@@ -1,5 +1,5 @@
 summary: An open-source audio processing library
 webpage: https://www.surina.net/soundtouch/
 version: 2.4.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libsoundtouch-2.4.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 9a3826155cfe135f0224a8bddf76288d858ed87d0b75cf595e6f9ec76d42e88a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libsoundtouch-2.4.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 6e09293d8b27cfbe3f3f1498ae44ef755697d26ccd17557c626667b5caf8e59f

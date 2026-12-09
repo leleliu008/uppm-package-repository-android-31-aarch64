@@ -1,5 +1,5 @@
 summary: Cargo subcommands to build and test all feature flag combinations
 webpage: https://github.com/frewsxcv/cargo-all-features
 version: 1.12.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/cargo-all-features-1.12.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 347cc5d0c1c0ecc75f5f7edb783c732342b9d8b49b8504bb7dd55fbcb58f113b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/cargo-all-features-1.12.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 38c4ec5e741c0a6bd8389355558d062c4d0c9d8b966e071c60b6b932fc39a8e5

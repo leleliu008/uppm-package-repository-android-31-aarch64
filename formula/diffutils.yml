@@ -1,5 +1,5 @@
 summary: A package of several programs related to finding differences between files
 webpage: https://www.gnu.org/software/diffutils
 version: 3.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/diffutils-3.12-android-31-arm64-v8a.release.tar.xz
-bin-sha: 34aab4165eee3a081754e72d533525c508b11621d98f8b0fc602bc71aa7025ff
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/diffutils-3.12-android-31-arm64-v8a.release.tar.xz
+bin-sha: 06ca5a2904892f10c1466c2247e46939ddb2b7d44abdfb4e224fca04d8b2a360

@@ -1,5 +1,5 @@
 summary: Implementation of CRC32C with CPU-specific acceleration
 webpage: https://github.com/google/crc32c
 version: 1.1.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libcrc32c-1.1.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: c88723cc05408067e8c5185050bb3a9e685c8332f6d6b14e4a6914009c660bfa
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libcrc32c-1.1.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: c95cc9bf94dcfc46ff2a6fa363650284dcacffad53aca0ef9b84e48a8c38e36c

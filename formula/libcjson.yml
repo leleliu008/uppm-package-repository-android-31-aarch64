@@ -1,5 +1,5 @@
 summary: Ultralightweight JSON parser in ANSI C
 webpage: https://github.com/DaveGamble/cJSON
 version: 1.7.19
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libcjson-1.7.19-android-31-arm64-v8a.release.tar.xz
-bin-sha: 5c24a130737969dee87d1e8c1799dc002802807b5d417fb1af14bee9b71f4116
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libcjson-1.7.19-android-31-arm64-v8a.release.tar.xz
+bin-sha: 375492abfc982992a4d8bab4b2e326a6b9efa72debbb3c8cc130992cb557efbc

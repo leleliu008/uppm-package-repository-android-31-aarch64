@@ -1,5 +1,5 @@
 summary: A small library for rendering Postscript documents
 webpage: https://wiki.freedesktop.org/www/Software/libspectre/
 version: 0.2.12
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libspectre-0.2.12-android-31-arm64-v8a.release.tar.xz
-bin-sha: 475376510bf3b1c8e4fa423d589f3141f85585c7cd76f515f9adc214ec163c7a
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libspectre-0.2.12-android-31-arm64-v8a.release.tar.xz
+bin-sha: 5239a0857a2b7823b9ed1a38cb540c3336fccf94c68ebcf82b0581ecb8171a4c

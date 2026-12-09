@@ -1,5 +1,5 @@
 summary: A command-line tool for synchronizing files
 webpage: https://rsync.samba.org/
 version: 3.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/rsync-3.5.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: eee51bdebbb98e318ca5eb76848002926db943907dc3ebfe8c8c459244fa6a75
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/rsync-3.5.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: ddfa2995673273c8f5bdd71f45d85d92a26063ba1838df0f070c225fd9be2acc

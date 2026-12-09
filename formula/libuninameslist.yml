@@ -1,5 +1,5 @@
 summary: Library of Unicode names and annotation data
 webpage: https://github.com/fontforge/libuninameslist
 version: 20260918
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libuninameslist-20260918-android-31-arm64-v8a.release.tar.xz
-bin-sha: 681c4acb52e882903e828d5366df0d5a18e5d315e727eaa59b469c83d2b8a2d8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libuninameslist-20260918-android-31-arm64-v8a.release.tar.xz
+bin-sha: 65ef41923376face47e4c376674d2d784cdf5a4914bff921feef8856e9fd4ac1

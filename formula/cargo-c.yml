@@ -1,5 +1,5 @@
 summary: A helper program to build and install C-ABI compatible dynamic and static libraries
 webpage: https://github.com/lu-zero/cargo-c
 version: 0.10.28
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/cargo-c-0.10.28-android-31-arm64-v8a.release.tar.xz
-bin-sha: 264a8551627119d1d2fd56afd4d8cceb38d2a8dbeb53e65b480766ed10b8d2d3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/cargo-c-0.10.28-android-31-arm64-v8a.release.tar.xz
+bin-sha: 36c347f7c6a4dbfae5f3bd872209302ab31f5a4dfb28dbfd815c445bb5e3d77a

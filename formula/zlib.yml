@@ -1,5 +1,5 @@
 summary: A general purpose data compression library
 webpage: https://zlib.net/
 version: 1.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.2/zlib-1.4-android-31-arm64-v8a.release.tar.xz
-bin-sha: 0b422dadfe5d8dca12a039d159b8fb9b4e23821bba4c94b298e74a51c7d75829
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.2/zlib-1.4-android-31-arm64-v8a.release.tar.xz
+bin-sha: 4906634d4e5764a178f50f40a243c957f7e1e432c01123becb33594b2a4f7768

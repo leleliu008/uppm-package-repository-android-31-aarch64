@@ -1,5 +1,5 @@
 summary: Linux virtual machines
 webpage: https://lima-vm.io/
-version: 2.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/lima-2.3.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: f4b006ea3cd3ffe53347cbee6ff4b58d5f6a6e022ae291fac263287e960f4a50
+version: 2.3.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/lima-2.3.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: a0da84257088a0b59eba28aa8733271010ae6ffa4e20a5d1e451dd1d8268e999

@@ -1,5 +1,5 @@
 summary: Low-level cryptographic library
 webpage: https://www.lysator.liu.se/~nisse/nettle
 version: 4.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libnettle-4.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: e8c20853a8dec73c530629332873a92b814e6a5b3073cadd353f4a481f64c461
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libnettle-4.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 3804dde3766b5f93b536f7b596148dbb1d65a38d87448316e05f60e537be5f5c

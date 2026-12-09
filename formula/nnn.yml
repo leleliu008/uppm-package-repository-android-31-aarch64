@@ -1,5 +1,5 @@
 summary: Tiny, lightning fast, feature-packed file manager
 webpage: https://github.com/jarun/nnn
 version: 5.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/nnn-5.3-android-31-arm64-v8a.release.tar.xz
-bin-sha: 2ecf072e6145958894b410bae8e3e4c1512baf4600605b6eb2a427ceabaeb4d3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/nnn-5.3-android-31-arm64-v8a.release.tar.xz
+bin-sha: 99738492c0078e1f8b3e847075c77a8ed961cbf4278f366332e80bf7a8ccc226

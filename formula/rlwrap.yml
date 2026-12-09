@@ -1,5 +1,5 @@
 summary: Readline wrapper, adds readline support to tools that lack it
 webpage: https://github.com/hanslub42/rlwrap
 version: 0.48
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/rlwrap-0.48-android-31-arm64-v8a.release.tar.xz
-bin-sha: c99d86a11f2d639a1b8b3d69880788ce9d5d03c9709b857e1778bd6b458f1c4e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/rlwrap-0.48-android-31-arm64-v8a.release.tar.xz
+bin-sha: 7a551d7a84ce7e4f9b43a30f67f71abef6229de3a6f59c744ad10434a9c7e04a

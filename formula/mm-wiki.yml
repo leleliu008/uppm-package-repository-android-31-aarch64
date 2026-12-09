@@ -1,5 +1,5 @@
 summary: wiki manage service
 webpage: https://github.com/phachon/mm-wiki
 version: 0.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/mm-wiki-0.2.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 53039606e7d67b7ea20ffd5721555f49156af6295fb5b0465c652e8041e7c296
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/mm-wiki-0.2.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: d8c1b30d7d3cc388a2534320aa55c0f2880e4aa6ebaeadbfe8c5fb94248a5379

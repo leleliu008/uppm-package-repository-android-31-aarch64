@@ -1,5 +1,5 @@
 summary: Cross-platform make
 webpage: https://www.cmake.org/
 version: 4.5.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/cmake-4.5.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: db414d9b06da164cba6efa07375bfa4957cc61e520fed074c4d187a08d4ee5ec
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/cmake-4.5.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: a061f6eddb0273433df7460b394f72af002b6f743ff300c9c54e1b62ea62de44

@@ -1,5 +1,5 @@
 summary: C library for downloading files from servers
 webpage: https://gitlab.com/gnuwget/wget2
 version: 2.3.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libwget-2.3.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 6f33d4e8d60383256112aa2d8a610d23254d4fa56d5ba73b2e93ab0092f7b589
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libwget-2.3.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 36099f30d27ab1707ac889e537c5d7b5d76d686e7e144fa1143f33c9d636bbd6

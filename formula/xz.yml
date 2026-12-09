@@ -1,5 +1,5 @@
 summary: A free, general-purpose data compression with a high compression ratio
 webpage: https://tukaani.org/xz
-version: 5.8.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/xz-5.8.4-android-31-arm64-v8a.release.tar.xz
-bin-sha: d2fccf650b137e2e3d083f6ebf8e897a736549e50452087a1edfd4d2a4a6713b
+version: 5.8.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.2/xz-5.8.5-android-31-arm64-v8a.release.tar.xz
+bin-sha: df5a9f41f964884550c22b639fec8c29fef2609b53ec030fd81a3555f9db7666

@@ -1,5 +1,5 @@
 summary: GNU netcat is a GNU rewrite of the classic netcat (aka nc) utility for reading and writing data on TCP and UDP streams
 webpage: https://netcat.sourceforge.net/
 version: 0.7.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/netcat-0.7.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 46bba588032ed4b13755e2d6b907083f908ff700e4b3085938c6cd4d51e1f782
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/netcat-0.7.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 20c626f660ef2a84c2f07c96392d3221f749f37597f9b40cb80c93fe0e1fae78

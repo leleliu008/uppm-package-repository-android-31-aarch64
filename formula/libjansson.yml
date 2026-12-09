@@ -1,5 +1,5 @@
 summary: C library for encoding, decoding, and manipulating JSON
 webpage: https://digip.org/jansson
 version: 2.15.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libjansson-2.15.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: eb09a6ea1a871def7d709568f8fbf3f010c8fd04426e6d7d50abb3b9645ff4ab
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libjansson-2.15.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 2e72b42eaa95a5660f7db87ce33dc6dba40091f954792a1efb9a26c94339cb2c

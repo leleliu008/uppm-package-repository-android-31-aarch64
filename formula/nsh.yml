@@ -1,5 +1,5 @@
 summary: Fish-like, POSIX-compatible shell
 webpage: https://github.com/nuta/nsh
 version: 0.4.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/nsh-0.4.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: d55d0fcd430ee123318fd70367a4a56bbb5c53fb8026fb57e8d3933dcf8012fc
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/nsh-0.4.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 573ca7dd197664eeee94d620fc3368dd22733f8a15ea01d1a5c35fdf13c43c98

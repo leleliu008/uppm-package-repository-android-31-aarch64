@@ -1,5 +1,5 @@
 summary: A small, fast, portable SSH implementation, including support for SCP and SFTP
 webpage: https://github.com/wolfSSL/wolfssh
 version: 1.6.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libwolfssh-1.6.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 633b1cd623f0df608615061d4030849aa649b82a47021994fa46ca273dbba9d3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libwolfssh-1.6.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 669e7f4d5d632ac2edefc99cca15f75163d702034a30bbf5661370fdbb72d297

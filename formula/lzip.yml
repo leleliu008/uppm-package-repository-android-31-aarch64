@@ -1,5 +1,5 @@
 summary: LZMA-based compression program similar to gzip or bzip2
 webpage: https://www.nongnu.org/lzip
 version: 1.26
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/lzip-1.26-android-31-arm64-v8a.release.tar.xz
-bin-sha: 2bedbe91babed7e47859478ae69358eacaf7495e3fd50ca95dc02e141605cf81
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/lzip-1.26-android-31-arm64-v8a.release.tar.xz
+bin-sha: 73217ee010cfd95531433004c18cff055d433349fd365e4145d43dd451096a98

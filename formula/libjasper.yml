@@ -1,5 +1,5 @@
 summary: Library for manipulating JPEG-2000 images
 webpage: https://ece.engr.uvic.ca/~frodo/jasper/
 version: 4.2.9
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libjasper-4.2.9-android-31-arm64-v8a.release.tar.xz
-bin-sha: 6f5cda51e269e9680369c45e7926d9538684ad15e7571bd7d2ac2de5a2e31907
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libjasper-4.2.9-android-31-arm64-v8a.release.tar.xz
+bin-sha: 548a91562e638748e7eef40efefed8c6259423c55885e433cdfc1332a8fb6bc0

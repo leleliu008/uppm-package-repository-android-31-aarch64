@@ -1,0 +1,5 @@
+summary: String internment library
+webpage: https://www.netsurf-browser.org/projects/libwapcaplet/
+version: 0.4.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libwapcaplet-0.4.3-android-31-arm64-v8a.release.tar.xz
+bin-sha: 94d07f96417c964db7fff38965ad410995649dab819a5e88f911d74c36fd017d

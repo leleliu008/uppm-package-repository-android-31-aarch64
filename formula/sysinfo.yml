@@ -1,5 +1,5 @@
 summary: A command-line tool to show your currently running system information
 webpage: https://github.com/leleliu008/sysinfo
-version: 2026.12.03
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/sysinfo-2026.12.03-android-31-arm64-v8a.release.tar.xz
-bin-sha: cfc1333f0db65ad124b2c92edcdd42600c6acd98e64b42b8bd42c9521137a661
+version: 2026.12.08
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/sysinfo-2026.12.08-android-31-arm64-v8a.release.tar.xz
+bin-sha: 626b75a550e64b4bcb3cd4162bcaa4f6e8cf0ea89ce366a52c0caa1824a2be8b

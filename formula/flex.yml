@@ -1,5 +1,5 @@
 summary: The Fast Lexical Analyzer, generates Scanners (tokenizers)
 webpage: https://github.com/westes/flex
-version: 2.7.15
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/flex-2.7.15-android-31-arm64-v8a.release.tar.xz
-bin-sha: 9de9da4f89183fb73f42af4ae0ca25dfff235fa48570f3ba59ba7702891859c9
+version: 2.7.17
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/flex-2.7.17-android-31-arm64-v8a.release.tar.xz
+bin-sha: 8e7b871cf9ebddc4531eccfcee912a57b89bcd25ce11e8e5e2e81881a40c82ba

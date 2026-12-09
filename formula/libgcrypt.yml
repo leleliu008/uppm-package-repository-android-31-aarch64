@@ -1,5 +1,5 @@
 summary: Cryptographic library based on the code from GnuPG
 webpage: https://www.gnupg.org/related_software/libgcrypt/
-version: 1.12.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libgcrypt-1.12.4-android-31-arm64-v8a.release.tar.xz
-bin-sha: ef6ffac018c23577734c4d7d4b5025ee228e4b35e215a8e36403ed2068551448
+version: 1.12.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libgcrypt-1.12.5-android-31-arm64-v8a.release.tar.xz
+bin-sha: 98aa1be55a0dbb3379c6ebc2a106c8ca0d0439d64dec0696485c0262f9278944

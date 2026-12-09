@@ -1,5 +1,5 @@
 summary: App development framework of Golang
 webpage: https://goframe.org
-version: 2.10.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/gf-2.10.6-android-31-arm64-v8a.release.tar.xz
-bin-sha: ef91549a1673921c48edce1263cb6c1842d8046cd357d9cfd073bab36d1d821e
+version: 2.10.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/gf-2.10.7-android-31-arm64-v8a.release.tar.xz
+bin-sha: 90fcb2192f7cfd807cc95ed5d0cbe98b42e7545ef5e38c10db14eb19b4a3367a

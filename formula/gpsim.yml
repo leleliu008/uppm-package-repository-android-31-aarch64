@@ -1,5 +1,5 @@
 summary: Simulator for Microchip PIC microcontrollers
 webpage: https://gpsim.sourceforge.io/
 version: 0.32.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/gpsim-0.32.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: a021b468d25bdf8e30cb12e2e8cdf57622f8a9cf87aaf18e7363f0c7dd599787
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/gpsim-0.32.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 19c6458967fcba868c5b84f494c879827a1deb79015ba79b1db37f4e48a62166

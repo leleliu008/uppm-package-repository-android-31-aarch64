@@ -1,5 +1,5 @@
 summary: A lightweight and flexible command-line JSON processor
 webpage: https://jqlang.github.io/jq/
 version: 1.8.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/jq-1.8.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: d43fe91c325807a08c2a61fa54c4936a18245c66ea188d5842fc7313dad8b5a5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/jq-1.8.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 5f76667096f651383881eeaea0ad9980faa7e9ae699a5b11eb2da060aaf42e3c

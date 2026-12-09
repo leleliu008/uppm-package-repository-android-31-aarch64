@@ -1,5 +1,5 @@
 summary: glob(3) implementation
 webpage: https://pubs.opengroup.org/onlinepubs/9699919799/functions/glob.html
-version: 2026.12.04
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libglob-2026.12.04-android-31-arm64-v8a.release.tar.xz
-bin-sha: 6e648b1e84e6fb47d59a786b89eb5bf62dfe60043b6d0fe68072c5687eccb535
+version: 2026.12.08
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libglob-2026.12.08-android-31-arm64-v8a.release.tar.xz
+bin-sha: 1d4899c29927212c6dd7314462a136f50b609b3cb5a599ebe39fed25ade024f0

@@ -1,5 +1,5 @@
 summary: Alternative to backtracking PCRE-style regular expression engines
 webpage: https://github.com/google/re2
 version: 2025.11.05
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/libre2-2025.11.05-android-31-arm64-v8a.release.tar.xz
-bin-sha: 6acc56413887e38aeb7634891116789e738e554f6d9b2ac21726a92806fdb4b2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libre2-2025.11.05-android-31-arm64-v8a.release.tar.xz
+bin-sha: be61e0067de2deffacc83d77a5260e165c2c5f8ba628e3fa4ee006304c627ccc

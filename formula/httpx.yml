@@ -1,5 +1,5 @@
 summary: Fast and multi-purpose HTTP toolkit
 webpage: https://github.com/projectdiscovery/httpx
-version: 1.13.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/httpx-1.13.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: cfc96e8ddf3627a5e14294b948dfd175d9bf673df7974183ef0c7570cb2dbba2
+version: 1.13.1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/httpx-1.13.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 0f77c31478d8903c397f47f5dccd0af0216959e2372ade1b5ceb5c06d53df125

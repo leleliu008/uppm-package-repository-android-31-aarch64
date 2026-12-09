@@ -1,5 +1,5 @@
 summary: Zlib replacement with optimizations for next generation systems
 webpage: https://github.com/zlib-ng/zlib-ng
 version: 2.3.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.2/zlib-ng-2.3.3-android-31-arm64-v8a.release.tar.xz
-bin-sha: a02a00607eb65e9eb60e621a271eaddf5d804870e1c4ece7297756ed6c7a0158
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.2/zlib-ng-2.3.3-android-31-arm64-v8a.release.tar.xz
+bin-sha: 58709e941bd7bba1ffc84daef90142b3852dd1b95448dcfd9af34f906469bfcc

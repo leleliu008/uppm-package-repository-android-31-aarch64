@@ -1,5 +1,5 @@
 summary: TCP over DNS tunnel
 webpage: https://packages.debian.org/sid/dns2tcp
 version: 0.5.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/dns2tcp-0.5.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: 26c20303268d34c4547945e3f5e14f8147657389783644a7093b39b73f537b56
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/dns2tcp-0.5.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 25f726b01fa3458a535c2b3e4384ceecbc4f6a21a496f598b079fb925a6f6521

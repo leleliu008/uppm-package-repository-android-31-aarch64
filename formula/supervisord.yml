@@ -1,5 +1,5 @@
 summary: A go-lang supervisor implementation
 webpage: https://github.com/ochinchina/supervisord
 version: 0.7.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/supervisord-0.7.6-android-31-arm64-v8a.release.tar.xz
-bin-sha: 8c1fe9b11ff578e99639589d53ef601de54ad82ea16dd5732aefe2aa9480e881
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/supervisord-0.7.6-android-31-arm64-v8a.release.tar.xz
+bin-sha: 8f99a0846535eb061cc777c87be0987b484217b65029ae642a639e2be754e344

@@ -1,5 +1,5 @@
 summary: Matching Algorithm with Recursively Implemented StorAge
 webpage: https://github.com/s-yata/marisa-trie
 version: 0.3.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/marisa-0.3.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: a5fdac0327cae33a5d1d3b9b40e6657951fbcfd7cf16a3a9c701406fb077510e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/marisa-0.3.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 29817a07ab9cdc1ad6fba5a519c0a628581257a401959422ff6e69989efce9c2

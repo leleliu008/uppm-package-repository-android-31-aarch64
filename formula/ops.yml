@@ -1,5 +1,5 @@
 summary: Build and Run Nanos Unikernels
 webpage: https://nanos.org/
 version: 0.1.47
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.04.1/ops-0.1.47-android-31-arm64-v8a.release.tar.xz
-bin-sha: 0f166f9b264f524bcfbac8e8e628ef22268afcbbfb89267390be0f6e2dccf941
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/ops-0.1.47-android-31-arm64-v8a.release.tar.xz
+bin-sha: 8a2183873fc9c658287ea9c89a03bbcddec7c604c7e68817c4df6caf683de813

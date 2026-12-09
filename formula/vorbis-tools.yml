@@ -1,0 +1,5 @@
+summary: Ogg Vorbis CODEC tools
+webpage: https://github.com/xiph/vorbis-tools
+version: 1.4.3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/vorbis-tools-1.4.3-android-31-arm64-v8a.release.tar.xz
+bin-sha: 55580eddd1462e9b1202d2bdbfd2c024ff16cc749cde1f59e09a52122d28ecf7
