@@ -1,5 +1,5 @@
 summary: C library for downloading RTMP streaming media
 webpage: https://rtmpdump.mplayerhq.hu
 version: 2.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/librtmp-2.6-android-31-arm64-v8a.release.tar.xz
-bin-sha: bb39a1a4184b8f0434eadf907b7147e1887b33bfc46b728d8db1d8089918c5f8
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/librtmp-2.6-android-31-arm64-v8a.release.tar.xz
+bin-sha: 4e501e98d03e9994f0182baca84a6d3ad90ab28e65604c48f6d2d49e322d118b

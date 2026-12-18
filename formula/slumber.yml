@@ -1,5 +1,5 @@
 summary: Terminal-based HTTP/REST client
 webpage: https://slumber.lucaspickering.me/
-version: 5.4.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/slumber-5.4.4-android-31-arm64-v8a.release.tar.xz
-bin-sha: 556f62d437d4fd95a0b16c9c472be7ff297d2c5610456d3e09d648fdf65967fc
+version: 5.4.5
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/slumber-5.4.5-android-31-arm64-v8a.release.tar.xz
+bin-sha: 6320e5310ef3dab3a5f0a8e7b4274776ddbd9b8f77bf2ca2124849baf91050ea

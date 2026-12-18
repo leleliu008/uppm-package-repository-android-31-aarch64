@@ -1,5 +1,5 @@
 summary: An extremely fast Python package and project manager, written in Rust
 webpage: https://github.com/astral-sh/uv
-version: 0.13.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/uv-0.13.13-android-31-arm64-v8a.release.tar.xz
-bin-sha: 3324aa46ac527beead3b4950f7d85630e00dce2ffc1d5c4a77db19e98fd7c182
+version: 0.13.17
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/uv-0.13.17-android-31-arm64-v8a.release.tar.xz
+bin-sha: cdabf22495abd564cae281675c46215024b12a7b6f0a409e559733e6ea0a35a3

@@ -1,5 +1,5 @@
 summary: BSD tar
 webpage: https://www.libarchive.org/
 version: 3.8.11
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/bsdtar-3.8.11-android-31-arm64-v8a.release.tar.xz
-bin-sha: c309f20f4cb2d58485ba74b0df592b2aa25c6fa615c68ca2bd8571c6a96ef220
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/bsdtar-3.8.11-android-31-arm64-v8a.release.tar.xz
+bin-sha: d07e5fad5794838e96b81556dcc81fbe7b30f54b1dc352c458d2b522441785b7

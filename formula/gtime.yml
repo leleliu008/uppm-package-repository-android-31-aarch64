@@ -1,5 +1,5 @@
 summary: GNU implementation of time utility
 webpage: https://www.gnu.org/software/time
 version: 1.10
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/gtime-1.10-android-31-arm64-v8a.release.tar.xz
-bin-sha: a2556b22a0830242efb88a68f0aade770b1260a47e28975fef3f2bac31ebeb9e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/gtime-1.10-android-31-arm64-v8a.release.tar.xz
+bin-sha: 5d1e12c8fe8d5b31276aedd65b9a94748b877909e8936df944125e0da1c1a318

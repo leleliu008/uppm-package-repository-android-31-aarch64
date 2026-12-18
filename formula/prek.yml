@@ -1,5 +1,5 @@
 summary: Pre-commit re-implemented in Rust
 webpage: https://github.com/j178/prek
 version: 0.6.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/prek-0.6.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: c0df85abe50864783c2b1dee1c8d33683adec9d0fa3f5ccf11d06c6523efef80
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/prek-0.6.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: b5dfffa52a1ba1ad40654a13b6e8f6efba6c4ea8f14c5dc590893cd81af83656

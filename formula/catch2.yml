@@ -1,5 +1,5 @@
 summary: Modern, C++-native, header-only, test framework
 webpage: https://github.com/catchorg/Catch2
 version: 3.16.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/catch2-3.16.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: d4bd561602880a66ee192009960021c8c11a7321437ace352d95ef14f3154116
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/catch2-3.16.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 83711f526ccf9968491f4dd0cedba7b150a4b73ce7fce566bc90abbefa9df733

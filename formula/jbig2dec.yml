@@ -1,5 +1,5 @@
 summary: JBIG2 decoder and library (for monochrome documents)
 webpage: https://jbig2dec.com/
 version: 0.20
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/jbig2dec-0.20-android-31-arm64-v8a.release.tar.xz
-bin-sha: 69a5cd5e3b60ac4beffd4495bb6deb848f5d7f7af128f0f004f4f04dda96f440
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/jbig2dec-0.20-android-31-arm64-v8a.release.tar.xz
+bin-sha: ecc1a4056e9cb77baa81cb78ea56fd59a7cc3dd7353e5fa4286520014deb40d1

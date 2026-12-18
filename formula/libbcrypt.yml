@@ -1,5 +1,5 @@
 summary: A password hashing method based on the Blowfish block cipher, provided via the crypt(3) and a reentrant interface
 webpage: https://www.openwall.com/crypt
-version: 2026.12.08
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libbcrypt-2026.12.08-android-31-arm64-v8a.release.tar.xz
-bin-sha: cab24c439c00894fbb517b79e14e76a819e75c1925fc5dbea79c408f3f945d4d
+version: 2026.12.18
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libbcrypt-2026.12.18-android-31-arm64-v8a.release.tar.xz
+bin-sha: 45e57aaea75fe505b4400b7f1e4c0d115013a91c36e0bdd84a84c350d68c839c

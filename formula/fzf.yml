@@ -1,5 +1,5 @@
 summary: A command-line fuzzy finder written in Go
 webpage: https://github.com/junegunn/fzf
-version: 0.75.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/fzf-0.75.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 1e3d713d2dd042fe2c2e90ee04fcfa95d9dfb6bf100208dc3f58e94d0e159685
+version: 0.76.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/fzf-0.76.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 68a17bfb1a2e24487865e999d119476fad9cde818dee20479df54604cc64dcf9

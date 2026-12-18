@@ -1,5 +1,5 @@
 summary: A reference implementation of JPEG XL image format (encoder and decoder)
 webpage: https://jpeg.org/jpegxl/index.html
 version: 0.13.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libjxl-0.13.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: d397cad3df7591fb44eaff7694dffdca1c4e88f25bcb1077e5edae8c7e69fdd6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libjxl-0.13.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: e2c529357bb00a72d4b89a71fb55f46cca6bba25a0e509fe6df0f3af58deee2a

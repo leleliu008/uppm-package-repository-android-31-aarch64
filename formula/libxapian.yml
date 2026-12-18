@@ -1,5 +1,5 @@
 summary: C++ search engine library
 webpage: https://xapian.org/
 version: 2.2.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libxapian-2.2.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: ff83ac9e9b9c54ac431e6207e99974319120505a62cd98920d2fa7efa872e31d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libxapian-2.2.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: da616130a11fb1833c6b74b5227b77b137ec61bdeaf9bd0e905db91d63f287bf

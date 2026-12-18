@@ -1,5 +1,5 @@
 summary: Hybrid lossless audio compression
 webpage: https://www.wavpack.com/
 version: 5.9.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libwavpack-5.9.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 757e611676114467a1fcd249458e178be45509769f2b901076dabf0862c0862b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libwavpack-5.9.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: a083a1c4eb0aa57f8cec3da6454b6ac5bda8444b96726d0ab222bd1c832e2e74

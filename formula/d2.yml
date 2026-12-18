@@ -1,5 +1,5 @@
 summary: A modern diagram scripting language that turns text to diagrams
 webpage: https://github.com/d2lang/d2
-version: 0.10.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/d2-0.10.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: d846c80c2fc94d0ac9a06281b0b640850a8d2d241baa3e8356b508f9b9f661eb
+version: 0.11.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/d2-0.11.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 31a9c866af12feb5bcbc6ac91bad8d9f4640921ab4b08da7064c348c3d796e7b

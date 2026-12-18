@@ -1,5 +1,5 @@
 summary: Converts markdown into roff (man pages)
 webpage: https://github.com/cpuguy83/go-md2man
 version: 2.0.7
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/go-md2man-2.0.7-android-31-arm64-v8a.release.tar.xz
-bin-sha: 1dec92b8dc6c84e0cecae6bc1746bfcb2a4244b73bef0ae146ffdecf3dede15d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/go-md2man-2.0.7-android-31-arm64-v8a.release.tar.xz
+bin-sha: ca423c6e65663dda0a415cbc845e04a57e6a4ca44a60c27575655091a4049536

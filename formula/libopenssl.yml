@@ -1,5 +1,5 @@
 summary: Cryptography and SSL/TLS library
 webpage: https://openssl-library.org/
 version: 4.1.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libopenssl-4.1.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 48f8fcff7fcfb7a85365e0f3712c94d7f875ff725d0c68e2ce007388cd237671
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libopenssl-4.1.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 4a840f10581949230c7a5c9aefb4fe494d9fac61539ac3e055f559b2c38c6bf2

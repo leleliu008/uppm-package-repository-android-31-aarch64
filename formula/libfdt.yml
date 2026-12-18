@@ -1,5 +1,5 @@
 summary: C library for parsing and manipulating device tree data structures
 webpage: https://mirrors.edge.kernel.org/
 version: 1.8.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libfdt-1.8.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 879e3e25b53d3ab9801a71484ba9a8291a3373d48209102417d2522e8df354ec
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libfdt-1.8.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: e46d9daa38d903fa2130547ef760f14e7e76e690818a07a44de86699fa1263bc

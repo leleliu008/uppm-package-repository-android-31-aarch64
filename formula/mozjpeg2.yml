@@ -1,5 +1,5 @@
 summary: Improved JPEG encoder
 webpage: https://github.com/mozilla/mozjpeg
 version: 4.1.5
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/mozjpeg2-4.1.5-android-31-arm64-v8a.release.tar.xz
-bin-sha: 7f4cd90afda73086855be9933a344c9f8ec05971bb8c115267ffa447da3be45d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/mozjpeg2-4.1.5-android-31-arm64-v8a.release.tar.xz
+bin-sha: 31535255a86d0f45aed734db36051ed58ae2af3114cf4b3a08ad06749cf79b31

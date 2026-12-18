@@ -1,5 +1,5 @@
 summary: Universal Prebuild Package Manager
 webpage: https://github.com/leleliu008/uppm
 version: 0.15.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/uppm-0.15.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: bd592761fbbe6cec1e575adb306e8d235f5b542765c6bb2112756cf4847f3295
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/uppm-0.15.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 78d5c80f85c4fc4fd882d6e4b50f44771f91b5d756b80a08b9c3a78894b52bea

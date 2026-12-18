@@ -1,5 +1,5 @@
 summary: A command-line utility for converting text from one encoding to another
 webpage: https://www.gnu.org/software/libiconv
 version: 1.19.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/iconv-1.19.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 5acc2c42c707fcc5ad0f57688796545fe2211a79b76991eb69cdeea8b7236080
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/iconv-1.19.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 142dc90f5549ca297469208e7aa296ea635f327eb9f08cf2afcdaa642e048a50

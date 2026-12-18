@@ -1,5 +1,5 @@
 summary: A simple header-only C++ argument parser library
 webpage: https://github.com/Taywee/args
 version: 6.6.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/args-6.6.1-android-aarch64.release.tar.xz
-bin-sha: 84d7aff477e113abde618e962bf05c61341d0fb08500fbd4092376a3f66119e2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/args-6.6.1-android-aarch64.release.tar.xz
+bin-sha: 049a78377b2a48aeaab9dc560f7cd3d33c5000b2b6edff9a8a9097b937e981d4

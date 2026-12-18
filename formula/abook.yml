@@ -1,5 +1,5 @@
 summary: Address book with mutt support
 webpage: https://abook.sourceforge.io/
 version: 0.6.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/abook-0.6.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: 210f8850e6a9939a522b6d9850139c69ee677ae29f4239119c3fe7203a29a3a1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/abook-0.6.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 37387e00d2c4ba7903afb0b501fef4070fbd583fed2977037dc1e3d78a1d47d0

@@ -1,5 +1,5 @@
 summary: Platform-neutral API for system-level and libc-like functions
 webpage: https://developer.mozilla.org/docs/Mozilla/Projects/NSPR
 version: 4.41
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libnspr-4.41-android-31-arm64-v8a.release.tar.xz
-bin-sha: 8cf84fd541af17eb8b419f99ff325f055d5724939b4e60dfefcb4272dc432f34
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libnspr-4.41-android-31-arm64-v8a.release.tar.xz
+bin-sha: 18f9543e3a65e58ba242dec76f04828e60ee415fba9cc8cfffae34f305e1cccd

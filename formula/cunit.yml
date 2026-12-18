@@ -1,5 +1,5 @@
 summary: Lightweight unit testing framework for C
 webpage: https://cunit.sourceforge.io
 version: 2.1.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/cunit-2.1.3-android-31-arm64-v8a.release.tar.xz
-bin-sha: 4934e023239163bf8cc688f7df67eb226c2d648cd244b88550204b90592b6afa
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/cunit-2.1.3-android-31-arm64-v8a.release.tar.xz
+bin-sha: 7d7d7c19daf34645af84b8dcdeb6b71ef29310625aa784874706195ad0fbf5c0

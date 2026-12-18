@@ -1,5 +1,5 @@
 summary: A bash syntax highlighter that encourages/fixes variables quoting
 webpage: https://github.com/anordal/shellharden
 version: 4.3.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/shellharden-4.3.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: f26ffe8a59e45958736ae62ff167fe1fc6720fdcab29a26aa03991d7f76b83f1
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/shellharden-4.3.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: 703c913a8cd3511e3cc95ee603a6add02eddae45c7e49576bbca47f9b281d2be

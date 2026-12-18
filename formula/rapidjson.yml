@@ -1,5 +1,5 @@
 summary: A fast JSON parser and generator for C++ with SAX and DOM style APIs
 webpage: http://rapidjson.org/
 version: 1.1.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/rapidjson-1.1.0-android-aarch64.release.tar.xz
-bin-sha: 72da98bd06ae7f22fb30aa79e90a49f6091a157eec57406249b047efcdd51ac2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/rapidjson-1.1.0-android-aarch64.release.tar.xz
+bin-sha: cf52b290b3cfdfbe2bec0bb5e0e621ec31d9d86558e327cf4a323cf42c4a7931

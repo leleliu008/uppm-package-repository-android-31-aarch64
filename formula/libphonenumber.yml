@@ -1,5 +1,5 @@
 summary: C++ library for parsing, formatting, and validating international phone numbers
 webpage: https://github.com/google/libphonenumber
 version: 9.0.45
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libphonenumber-9.0.45-android-31-arm64-v8a.release.tar.xz
-bin-sha: 5c483e18b64879fa77eca154928c7d24e1c6646458877952db9193ea4c6edb7c
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libphonenumber-9.0.45-android-31-arm64-v8a.release.tar.xz
+bin-sha: 1960be0eee56972dc967544975d415d13b4f0d7809d9faeea5807d091e2b46b4

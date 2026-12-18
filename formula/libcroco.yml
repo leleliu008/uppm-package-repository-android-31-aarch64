@@ -1,5 +1,5 @@
 summary: CSS parsing and manipulation toolkit for GNOME
 webpage: https://gitlab.gnome.org/GNOME/libcroco
 version: 0.6.13
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libcroco-0.6.13-android-31-arm64-v8a.release.tar.xz
-bin-sha: ed04ce0db409ece2d68c7b36c1d07d97b7aab671e9559536fca8ef23701b835e
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libcroco-0.6.13-android-31-arm64-v8a.release.tar.xz
+bin-sha: d9627eb74a4e527ac59c1565ad2c93b6eb518f342b00af421855b7e9e4f8a306

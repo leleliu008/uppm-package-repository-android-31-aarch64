@@ -1,5 +1,5 @@
 summary: Open video compression format
 webpage: https://www.theora.org/
 version: 1.2.0
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libtheora-1.2.0-android-31-arm64-v8a.release.tar.xz
-bin-sha: 4347cd8af7c583a78e8fb889053f9a6ba66bc77b6aba1da821980d4a48ed52f4
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libtheora-1.2.0-android-31-arm64-v8a.release.tar.xz
+bin-sha: 8069464da51b0f58fba7e6891c0a83f52c9726dc757b86ccc9b1f40c2a6b9b7c

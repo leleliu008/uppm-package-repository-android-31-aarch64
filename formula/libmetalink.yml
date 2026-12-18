@@ -1,5 +1,5 @@
 summary: C library to parse Metalink XML files
 webpage: https://launchpad.net/libmetalink/
 version: 0.1.3
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libmetalink-0.1.3-android-31-arm64-v8a.release.tar.xz
-bin-sha: 4a9c330c424400b53f255fa7dccfef0a32a47ee1bc6181c6f6c4232bb883da3d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libmetalink-0.1.3-android-31-arm64-v8a.release.tar.xz
+bin-sha: 0ed4b73cceb1f5d9a676dc47c7ddcf72e9b3f53bf2989ecaf497993fb35b36d4

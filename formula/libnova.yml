@@ -1,5 +1,5 @@
 summary: A general purpose, double precision, Celestial Mechanics, Astrometry and Astrodynamics library
 webpage: https://libnova.sourceforge.net/
 version: 0.16
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libnova-0.16-android-31-arm64-v8a.release.tar.xz
-bin-sha: 2afdf42aeae975c3b8679d1dcefbc87acebb60cc1015dc52f4595e1335b34ff6
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libnova-0.16-android-31-arm64-v8a.release.tar.xz
+bin-sha: b45e02701ac52d429bf0161ed3912fb5c2d655d0f54cc3b203ee64eb9f8937df

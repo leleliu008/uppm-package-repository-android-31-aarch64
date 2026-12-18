@@ -1,5 +1,5 @@
 summary: A command-line tool to read, write, modify, and display EXIF data
 webpage: https://libexif.github.io/
 version: 0.6.22
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/exif-0.6.22-android-31-arm64-v8a.release.tar.xz
-bin-sha: fcb2c4809468c742d0a4da8ceb34732590937721217e644129cda225d94a5907
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/exif-0.6.22-android-31-arm64-v8a.release.tar.xz
+bin-sha: 0b59f121d400888bc93d8d354b538a74320e681bc8b7cef293eeb741819f43d9

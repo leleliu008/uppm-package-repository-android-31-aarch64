@@ -1,5 +1,5 @@
 summary: C++ library to benchmark code snippets, similar to unit tests
 webpage: https://github.com/google/benchmark
 version: 1.8.4
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/google-benchmark-1.8.4-android-31-arm64-v8a.release.tar.xz
-bin-sha: 14896b72bf113b8c1b8eb3b9ff32bbd2f5ae522344fc5c00b984ea343701088d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/google-benchmark-1.8.4-android-31-arm64-v8a.release.tar.xz
+bin-sha: 6ca6cf3e0424fefe293c8cb1236b4de68878fca58176a24f99b7164387cc52cf

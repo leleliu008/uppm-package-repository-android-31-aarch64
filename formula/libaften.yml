@@ -1,5 +1,5 @@
 summary: Audio encoder which generates ATSC A/52 compressed audio streams
 webpage: https://aften.sourceforge.net/
 version: 0.0.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libaften-0.0.8-android-31-arm64-v8a.release.tar.xz
-bin-sha: 52a316103c17e65e5e2bb083da448ec799ca70b3e60424c4c1cb4576c99462ab
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libaften-0.0.8-android-31-arm64-v8a.release.tar.xz
+bin-sha: bb248a93a6669323497bf1720f3cd855311f622a5c3bf5230a53c07591f816b7

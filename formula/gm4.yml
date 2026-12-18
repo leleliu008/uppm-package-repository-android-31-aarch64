@@ -1,5 +1,5 @@
 summary: Macro processing language
 webpage: https://www.gnu.org/software/m4
 version: 1.4.21
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/gm4-1.4.21-android-31-arm64-v8a.release.tar.xz
-bin-sha: 2f82b761011e1401ff9f057d82550c8711f27031379bd8cc34e19fdba45bfbff
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/gm4-1.4.21-android-31-arm64-v8a.release.tar.xz
+bin-sha: 038eae8209a68ae425d681f9f609e4bb149bc89b373fd07a5e15c49241ad1145

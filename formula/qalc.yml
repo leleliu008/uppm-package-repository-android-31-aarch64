@@ -1,5 +1,5 @@
 summary: A powerful and easy to use command-line calculator
 webpage: https://qalculate.github.io/
 version: 5.13.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/qalc-5.13.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: d6907125bf40f1246caba0d00ba044e395755ff533edf7d9a95c8272021b8ec2
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/qalc-5.13.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: e359e2112eb50c015035dc8bacd89fecacd594e36979103f8c5dccc01f05024b

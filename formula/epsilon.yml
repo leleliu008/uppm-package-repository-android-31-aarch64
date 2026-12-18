@@ -1,5 +1,5 @@
 summary: Powerful wavelet image compressor
 webpage: https://epsilon-project.sourceforge.io
 version: 0.9.2
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/epsilon-0.9.2-android-31-arm64-v8a.release.tar.xz
-bin-sha: 4272b7760a79521a31a6467a568f6a4e6b38d218b75071777f3a3ad925304a3b
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/epsilon-0.9.2-android-31-arm64-v8a.release.tar.xz
+bin-sha: aab97a678fd189bec808fe6c12b105ea6a06472780bbce79c67861be873ee09f

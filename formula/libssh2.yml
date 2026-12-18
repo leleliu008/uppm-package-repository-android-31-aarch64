@@ -1,5 +1,5 @@
 summary: C library implementing the SSH2 protocol
 webpage: https://libssh2.org/
 version: 1.11.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libssh2-1.11.1-android-31-arm64-v8a.release.tar.xz
-bin-sha: 4b5ab71e0e61c4db80b875c8fbbf7c11a54c0c6dcdf58741b7263aac6b29167d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libssh2-1.11.1-android-31-arm64-v8a.release.tar.xz
+bin-sha: 9240a0653876f74d524750b2d15fcd3554d8e7325bff06713457c7f2ec271f21

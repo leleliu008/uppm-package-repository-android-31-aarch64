@@ -1,5 +1,5 @@
 summary: A toolkit for manipulation of graphic images, including conversion of images between a variety of different formats
 webpage: http://netpbm.sourceforge.net/
 version: 10.86.51
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/netpbm-10.86.51-android-31-arm64-v8a.release.tar.xz
-bin-sha: 43095eda58e6d65526e9f2940a8d5eb6a46b9016ee6bb5e06ca7f7714ca73fe3
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/netpbm-10.86.51-android-31-arm64-v8a.release.tar.xz
+bin-sha: 63216100be0e3000c247467ea9cfc389de9ffef9cb661b3eed6e210b1a90b5d8

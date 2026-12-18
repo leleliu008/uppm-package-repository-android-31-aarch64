@@ -1,5 +1,5 @@
 summary: C/C++ implementation of a Sass compiler
 webpage: https://github.com/sass/libsass
 version: 3.6.6
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/libsass-3.6.6-android-31-arm64-v8a.release.tar.xz
-bin-sha: 1833bb17256da7b9e09567a4ef679be68bbb9aaf463fbd8940e5298dc1ca5348
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/libsass-3.6.6-android-31-arm64-v8a.release.tar.xz
+bin-sha: cb79b34923c3fab2330982c983396945de78c19cd4c391c8d17cce2efe620da2

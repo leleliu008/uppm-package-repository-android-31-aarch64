@@ -1,5 +1,5 @@
 summary: Open source continuous file synchronization application
 webpage: https://syncthing.net/
 version: 1.27.8
-bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.09.1/syncthing-1.27.8-android-31-arm64-v8a.release.tar.xz
-bin-sha: 46e89ab03ee6c3e1aa8faf43be75f56f358462ad2b562f2ea49a32486a0b4e2d
+bin-url: https://github.com/leleliu008/uppm-package-repository-android-31-aarch64/releases/download/2026.12.18.1/syncthing-1.27.8-android-31-arm64-v8a.release.tar.xz
+bin-sha: c23203bc12da862a9430e0b7a0c1d9614859dff4a306dc6a5862dd6098d42f71
